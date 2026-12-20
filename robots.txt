@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gout648.github.io/argos/sitemap.xml
