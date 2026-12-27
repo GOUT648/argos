@@ -1,18 +1,18 @@
 {
   "version": 1,
   "instagram": {
-    "asOf": "2026-12-27T15:32:09.000Z",
+    "asOf": "2026-12-27T17:02:22.000Z",
     "days": 30,
-    "followers": 522,
-    "media": 59,
-    "views": 8836,
-    "reach": 3795,
-    "interactions": 845,
-    "visits": 821
+    "followers": 523,
+    "media": 60,
+    "views": 8888,
+    "reach": 3802,
+    "interactions": 851,
+    "visits": 822
   },
   "youtube": {
-    "asOf": "2026-12-27T15:32:09.000Z",
+    "asOf": "2026-12-27T17:02:22.000Z",
     "count": 15,
-    "views": 1098
+    "views": 1074
   }
 }
